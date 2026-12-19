@@ -9,3 +9,4 @@ OFF_LOG = "1"
 [[kv_namespaces]]
 binding = "KV"
 id = "077333e4fd7847adb82ab1a2c74fdffc"
+# Trigger redeploy with KV binding
